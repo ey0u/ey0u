@@ -1,98 +1,99 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:080D18,45:123B46,100:080D18&height=220&section=header&text=JOEL%20WORKU&fontSize=54&fontColor=EAF2F5&animation=fadeIn&fontAlignY=38&desc=ENGINEERING%20SYSTEMS%20FOR%20A%20SMARTER%20WORLD&descAlignY=60&descSize=14" alt="Joel Worku — Engineering systems for a smarter world" />
+
+<img src="profile-hero.gif" alt="Joel Worku — Engineering Systems for a Smarter World" width="100%"/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-ey0u-111827?style=for-the-badge&logo=github)](https://github.com/ey0u)
+[![Focus](https://img.shields.io/badge/FOCUS-Full--Stack%20Engineering-0f766e?style=for-the-badge)](#)
+[![Mindset](https://img.shields.io/badge/MINDSET-Systems%20Thinking-164e63?style=for-the-badge)](#)
+
+**I turn complex processes into connected, intelligent digital systems.**
+
+Software Engineer · Full-Stack Developer · Data & Analytics Builder
+
 </div>
-
-<div align="center">
-  <a href="https://github.com/ey0u">
-    <img src="https://img.shields.io/badge/GitHub-ey0u-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20ENGINEERING-0F766E?style=for-the-badge" alt="Full-stack engineering" />
-  <img src="https://img.shields.io/badge/MINDSET-SYSTEMS%20THINKING-334155?style=for-the-badge" alt="Systems thinking" />
-</div>
-
-<h3 align="center">I turn complex processes into connected, intelligent digital systems.</h3>
-
-<p align="center">
-  Software Engineer&nbsp; · &nbsp;Full-Stack Developer&nbsp; · &nbsp;Data & Analytics Builder
-</p>
 
 ---
-
-## `01 / PROFILE`
-
-I build **connected digital systems** at the intersection of software engineering, data intelligence, and real-world operations. My work spans backend architecture, modern web and mobile applications, analytics platforms, and production environments — turning fragmented processes and information into secure, usable products.
-
-## `02 / WHAT I ENGINEER`
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>◈ Enterprise & Workflow Platforms</strong><br />
-      Service systems, case management, process automation, role-based access, and API-driven applications.
-    </td>
-    <td width="50%" valign="top">
-      <strong>◈ Data & Decision Intelligence</strong><br />
-      KPI dashboards, embedded business intelligence, SQL data models, and decision-support experiences.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>◈ Web & Mobile Products</strong><br />
-      Responsive interfaces, full-stack applications, authentication flows, and cross-platform product experiences.
-    </td>
-    <td width="50%" valign="top">
-      <strong>◈ Production Engineering</strong><br />
-      Dockerized deployments, Linux environments, performance testing, application hardening, and reliable delivery.
-    </td>
-  </tr>
+<tr>
+<td width="58%" valign="top">
+
+### `01 / ABOUT`
+
+I work at the intersection of **software engineering, data intelligence, and real-world operations**.
+
+I build applications and platforms that simplify complex workflows, connect fragmented information, and help organizations make better decisions.
+
+My work spans backend architecture, modern interfaces, APIs, analytics, and production infrastructure — with a systems-first approach from design to deployment.
+
+</td>
+<td width="42%" valign="top">
+
+### `02 / ENGINEERING FOCUS`
+
+- Enterprise & operational platforms
+- Workflow and process automation
+- API design & system integration
+- Data platforms & decision systems
+- Embedded analytics
+- Production deployment & hardening
+
+</td>
+</tr>
 </table>
 
-## `03 / TECHNOLOGY MATRIX`
+### `03 / TECHNOLOGY STACK`
 
-**Backend · APIs · Runtime**  
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,py&perline=5" alt="PHP, Laravel, Node.js, NestJS, Python" />
+**Backend & APIs**
 
-**Frontend · Web · Mobile**  
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind&perline=5" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS" />
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-425466?style=flat-square)
 
-**Data · Databases · Analytics**  
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&perline=3" alt="PostgreSQL, MySQL, Redis" />
-<img src="https://img.shields.io/badge/Apache%20Superset-20A6C9?style=flat-square&logo=apachesuperset&logoColor=white" alt="Apache Superset" />
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+**Frontend & Mobile**
 
-**Infrastructure · Delivery**  
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github&perline=5" alt="Docker, Linux, Nginx, Git, GitHub" />
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 
-## `04 / ENGINEERING MODE`
+**Data, Databases & Analytics**
 
-- **Think in systems** — design around the full process, not just an individual screen.
-- **Build with security in mind** — permissions, authentication, and data boundaries belong in the architecture.
-- **Ship for reality** — reliability, maintainability, deployment, and performance matter as much as implementation.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Apache Superset](https://img.shields.io/badge/Apache_Superset-20A6C9?style=flat-square&logo=apachesuperset&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-## `05 / NEXT FRONTIER`
+**Infrastructure & Delivery**
 
-Exploring the intersection of **applied AI/ML, data engineering, FinTech, scalable architectures, and intelligent workflow automation** — with a focus on technology that solves practical problems and creates measurable value.
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
+### `04 / SELECTED SYSTEMS`
+
+| Domain | What I build |
+|---|---|
+| **Operational platforms** | Service management, case handling, and institutional workflow systems |
+| **Data intelligence** | KPI dashboards, embedded analytics, and decision-support platforms |
+| **Connected applications** | Web/mobile products, API integrations, and secure access layers |
+| **Production engineering** | Containerized environments, deployment workflows, and application hardening |
+
+### `05 / CURRENT EXPLORATION`
+
+Exploring **AI / ML, intelligent workflow automation, data engineering, and FinTech** — especially where emerging technology can solve practical problems at scale.
 
 <div align="center">
-  <strong>Build beyond the interface. Connect the pieces. Engineer what comes next.</strong><br />
-  <sub>Explore the pinned repositories below for selected builds and experiments.</sub>
-</div>
 
+**BUILD BEYOND THE INTERFACE. THINK IN SYSTEMS. ENGINEER FOR IMPACT.**
 
-## `06 / THE SIGNAL`
+[GitHub](https://github.com/ey0u) · [Explore my repositories](https://github.com/ey0u?tab=repositories)
 
-I’m interested in ambitious ideas, meaningful engineering challenges, and collaborations that bring useful technology into the real world.
-
-<p align="center">
-  <strong>Less noise. Better systems. Bigger possibilities.</strong>
-  <br />
-  <sub>Building from Ethiopia · Thinking globally · Engineering with purpose</sub>
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D18,50:123B46,100:080D18&height=4&section=footer" width="100%" alt="" />
 </div>
